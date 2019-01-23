@@ -13,7 +13,9 @@ As the project originates from the Toucan Toco environment, the first developmen
 # V0:
 
 V0 focuses on the pipeline component, being able to translate an array of Mongo aggregation pipeline steps in visual components showing the series of steps.
+
 The objective for Toucan Toco is to be able to integrate this light component in its front-end, next to its already existing table view.
+
 Note that the Mongo aggregation pipelines are generated in the Toucan Toco software either manually by editing the query in an editor, or automatically through the manipulation of the table view (e.g. filtering a column). So the primary need here is to be able to manage the mongo steps as input and to render them visually.
 
 # V1:
