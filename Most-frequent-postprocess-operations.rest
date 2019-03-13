@@ -1,0 +1,43 @@
+.. csv-table:: Most frequently used operations
+   :header: "operation name", "#used"
+
+    rename,1666
+    melt,1387
+    replace,608
+    query,448
+    pivot,431
+    argmax,336
+    top,206
+    formula,198
+    percentage,192
+    fillna,135
+    divide,90
+    sort,90
+    subtract,70
+    convert_str_to_datetime,64
+    convert_datetime_to_str,63
+    cast,58
+    math,51
+    waterfall,42
+    split,38
+    compute_evolution_by_criteria,38
+    multiply,35
+    change_date_format,34
+    add,29
+    compute_evolution,24
+    groupby,24
+    add_aggregation_columns,23
+    compute_evolution_by_frequency,20
+    compute_cumsum,20
+    add_missing_row,20
+    two_values_melt,15
+    cumsum,10
+    concat,8
+    drop_duplicates,8
+    pivot_by_group,7
+    compute_ffill_by_group,6
+    rank,6
+    combine_columns_aggregation,4
+    strip,3
+    top_group,1
+    argmin,1
