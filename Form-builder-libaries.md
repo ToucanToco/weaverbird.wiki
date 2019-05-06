@@ -17,3 +17,7 @@ NOTE: https://github.com/vue-generators/vue-form-generator generates forms but d
 # Choices
 
 Despite being a nice library, https://gitlab.com/formschema/native was left out because we found it too hard to customize its output.
+
+# External references
+
+Mozilla maintains [this react library](https://github.com/mozilla-services/react-jsonschema-form) that targets the same goal.
